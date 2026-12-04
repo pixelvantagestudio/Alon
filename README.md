@@ -66,3 +66,5 @@ During the temporary phase you can restore the prior Netlify production deployme
 [Netlify redirect options](https://docs.netlify.com/manage/routing/redirects/redirect-options/)
 
 Distribute the source project without `.env` files, `node_modules`, or `dist`. Keep the placeholder-only `.env.example`. See [PROJECT_STATUS.md](PROJECT_STATUS.md) for verification results and open items.
+
+cloudfare deploy 1
